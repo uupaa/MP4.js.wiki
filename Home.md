@@ -14,3 +14,5 @@ TypedArray.toArrayBuffer(url, function(buffer) {
     var height   = mp4box.moov.trak.tkhd.height;   // px
 });
 ```
+
+![](https://gyazo.com/dcc8490f58e987bdb9d40cd963024a45.png)

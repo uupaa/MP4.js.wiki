@@ -41,7 +41,17 @@ ftyp は以下の構造を持ちます。
 - UINT8[4] boxType
 - UINT32   major_brand
 - UINT32   minor_version
-- UINT8[4] compatible_brands - この配列は box の終端まで連続しています
+- UINT8[4] compatible_brands - Box の終端まで配列が続いているため、4byteずつ終端まで読み込みます
+
+```js
+    // brand list: https://github.com/uupaa/MP4.js/wiki/Document#brand-list
+    var major_brand   = _read4Text(boxView);
+    var minor_version = _read4(boxView);
+    var compatible_brands = [];
+    for (var i = boxView.cursor, iz = boxView.source.length; i < iz; i += 4) {
+        compatible_brands.push( _read4Text(boxView) );
+    }
+```
 
 ### Brand List
 

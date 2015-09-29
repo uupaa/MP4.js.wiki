@@ -5,6 +5,11 @@ MP4 のファイルフォーマットを読み解くには、以下の公式ド�
 - ISO/IEC 14496-12:2005(E)
 - ISO/IEC 14496-15
 
+MP4 の元となった Apple の QuickTime のドキュメントにも多くのヒントがあります。MP4 の規格にならなかった ilst box (User Data List)の仕様についてもヒントがあります。
+
+- https://developer.apple.com/library/mac/documentation/QuickTime/QTFF/QTFFChap2/qtff2.html
+- [ilst box sepc](https://developer.apple.com/library/mac/documentation/QuickTime/QTFF/QTFFChap2/qtff2.html#//apple_ref/doc/uid/TP40000939-CH204-63839)
+
 14496-12 には MP4 の Box 構造について記述があります。14496-15 は 14496-12 に対して H264(AVC)を格納するための拡張です。
 
 MP4 コンテナにおける基本構造は Box と呼ばれます。boxSize には Box 全体の長さが記載されています。boxType は 4文字の ASCII コードです。
